@@ -4,11 +4,11 @@ The repo author is just a user of open source software. Author not been responsi
 
 The phrase "unnecessary diversity" was found in an ISO/IEC standard, reference 1, for programming languages. This repo begins a couple of code blocks to compare diversity among languages. The purposes are to 1) understand how personal programming might be less efficient and 2) guess the extent that reference 1 helped drafting committees mitigate diversity.
 
-The repo author is also not a a pastor. The phrase "unnecessary diversity" reminded of (reference 2): <i>Deuteronomy 22:10 (CSB) Do not plow with an ox and a donkey together.</i> Whether personal programming inconsistencies are causing inefficiency or if language diversity is contributing, programming sometimes feels like an ox and donkey were accidentally yoked.
+The repo author is also not a pastor. The phrase "unnecessary diversity" reminded of (reference 2): <i>Deuteronomy 22:10 (CSB) Do not plow with an ox and a donkey together.</i> Whether personal programming inconsistencies are causing inefficiency or if language diversity is contributing, programming different syntax sometimes feels like an ox and donkey were accidentally yoked.
 
 ## Repo
 
-Different branches in the repository are planned for each programming language included. the quantity of languages exceeds on person so a language might not be included due to inability to get that far.
+Different branches in the repository are planned for each programming language included. The quantity of languages exceeds one persons coding, so a languages might not be included at this time.
 
 ## Reference(s)
 
