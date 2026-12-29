@@ -4,11 +4,11 @@ The repo author is just a user of open source software. Author has not been resp
 
 The phrase "unnecessary diversity" was found in an ISO/IEC standard, reference 1, for programming languages. This repo begins a couple of small code blocks to compare diversity among a few languages. The purposes are to 1) understand how personal programming might be less efficient and 2) guess the extent that reference 1 helped drafting committees mitigate diversity.
 
-The repo author also had not advanced to a pastor so doesn't apply scriptures perfectly. The phrase "unnecessary diversity" reminded of (reference 2): <i>Deuteronomy 22:10 (CSB) Do not plow with an ox and a donkey together.</i> Whether personal programming inconsistencies cause inefficiency or if language diversity contributed, different syntax sometimes feels like an ox and donkey.
+The repo author also had not advanced to a pastor so doesn't apply scriptures perfectly. The phrase "unnecessary diversity" reminded of (reference 2): <i>Deuteronomy 22:10 (CSB) Do not plow with an ox and a donkey together.</i> Whether personal programming was inefficient or if language diversity contributed, different syntax feels like an ox and donkey together.
 
 ## Repo
 
-Different branches in the repository are planned for each programming language having code blocks. The quantity of languages exceeds one author so some languages might be delayed if they can be operated.
+Different branches in the repository are planned for each programming language having code blocks, as this is possible. A script diversity\_count.sh guesses an assessment of how different the languages were for a basic file code unit, ExistsFile. This script was just copied from stackoverflow and not evaluated for correctness. Also no criteria was known to estimate if languages in each file are similar enough or too diverse.
 
 ## Reference(s)
 
