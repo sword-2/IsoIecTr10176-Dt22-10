@@ -87,19 +87,23 @@ usrLocal/*
 .wget-hsts
 .wsl-config
 
+<<<<<<< Updated upstream
 #Nots (!) to include selected code files in repo 
 
+=======
+<<<<<<< Updated upstream
+=======
+#Nots (!) to include selected code files in repo 
+#diversity_count.sh
+
+>>>>>>> Stashed changes
+>>>>>>> Stashed changes
 #Nots (!) for bash
 intl/*
-!intl/2-apps_tools/
-intl/2-apps_tools/*
-!intl/2-apps_tools/bash/
-!intl/2-apps_tools/bash/diversity.sh
-intl/2-apps_tools/bash/old/
-intl/2-apps_tools/bash/variables/
 
 #Nots (!) for CaesarUS
 CaesarUS/*
+<<<<<<< Updated upstream
 !CaesarUS/2-apps_tools/
 CaesarUS/2-apps_tools/*
 !CaesarUS/2-apps_tools/Google/
@@ -108,6 +112,7 @@ CaesarUS/2-apps_tools/Google/*
 CaesarUS/2-apps_tools/Google/Go/*
 !CaesarUS/2-apps_tools/Google/Go/diversity.go
 !CaesarUS/2-apps_tools/Google/Go/file/
+<<<<<<< Updated upstream
 
 
 #Nots (!) for CaesarEU
@@ -123,3 +128,11 @@ CaesarEU/2-apps_tools/fpc/file/*
 !CaesarEU/2-apps_tools/fpc/file/ExistsFileUnit.pas
 !CaesarEU/2-apps_tools/fpc/file/RmFileUnit.pas
 !CaesarEU/2-apps_tools/fpc/file/WriteStringUnit.pas
+=======
+=======
+#sub-.gitignore files in subfolders
+
+#Nots (!) for CaesarEU
+CaesarEU/*
+>>>>>>> Stashed changes
+>>>>>>> Stashed changes
