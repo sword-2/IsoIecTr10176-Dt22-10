@@ -1,4 +1,4 @@
-// diversity.go.
+// diversity.go
 
 // diversity.go - verify selected small code modules are curently operating
 
