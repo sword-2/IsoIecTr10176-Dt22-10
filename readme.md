@@ -1,14 +1,14 @@
 # readme - IsoIecTr10176-Dt22:10
 
-The repo author is just a user of open source software. Author not been responsible for programming language design and not employed by [ISO](https://www.iso.org/working-with-iso.html) or [IEC](https://www.iec.ch/careers).
+The repo author is just a user of open source software. Author has not been responsible for programming language design and not hired into [ISO](https://www.iso.org/working-with-iso.html) or [IEC](https://www.iec.ch/careers).
 
-The phrase "unnecessary diversity" was found in an ISO/IEC standard, reference 1, for programming languages. This repo begins a couple of code blocks to compare diversity among languages. The purposes are to 1) understand how personal programming might be less efficient and 2) guess the extent that reference 1 helped drafting committees mitigate diversity.
+The phrase "unnecessary diversity" was found in an ISO/IEC standard, reference 1, for programming languages. This repo begins a couple of small code blocks to compare diversity among a few languages. The purposes are to 1) understand how personal programming might be less efficient and 2) guess the extent that reference 1 helped drafting committees mitigate diversity.
 
-The repo author is also not a pastor. The phrase "unnecessary diversity" reminded of (reference 2): <i>Deuteronomy 22:10 (CSB) Do not plow with an ox and a donkey together.</i> Whether personal programming inconsistencies are causing inefficiency or if language diversity is contributing, programming different syntax sometimes feels like an ox and donkey were accidentally yoked.
+The repo author also had not advanced to a pastor so doesn't apply scriptures perfectly. The phrase "unnecessary diversity" reminded of (reference 2): <i>Deuteronomy 22:10 (CSB) Do not plow with an ox and a donkey together.</i> Whether personal programming inconsistencies cause inefficiency or if language diversity contributed, different syntax sometimes feels like an ox and donkey.
 
 ## Repo
 
-Different branches in the repository are planned for each programming language included. The quantity of languages exceeds one persons coding, so a languages might not be included at this time.
+Different branches in the repository are planned for each programming language having code blocks. The quantity of languages exceeds one author so some languages might be delayed if they can be operated.
 
 ## Reference(s)
 
