@@ -1,0 +1,32 @@
+#!/bin/sh
+#limited FPC code blocks to compare with selected other programming langauges. 
+
+#Source, import, include local common bash code
+	#get funtion source_mod that can source one file or whole directory containing *.sh files
+	source "${HOME}"/intl/2-apps_tools/bash/source/source_mod.sh 
+	source_mod "$HOME/intl/2-apps_tools/bash/file/" '*' #simple file functions
+	#source_mod "$HOME/intl/2-apps_tools/bash/variables/Pray.sh" '1' #variables for this unit
+
+
+main() {
+	file1=diversity
+	case "${1}" in
+		"c") #compile diversity.dpr
+			#printf '\n./0 is about to compile with fpc'
+			fpc -MDELPHI -g -gl ${file1}.dpr -Fufile
+			;;
+		"r") #run diversity program
+			./diversity
+			#printf '\n./0 completed running of ./diversity'
+			;;
+		"rd") #run with debugger
+			gdb ${file1}
+			#quite to get out of gdb.
+			;;
+		*)
+			printf '\nunexpected choice / case %s, exiting' "$choice"; exit 1
+			;;
+	esac
+}
+
+main "$@"; exit 0
